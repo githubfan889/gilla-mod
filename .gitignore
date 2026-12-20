@@ -1,0 +1,6 @@
+build/
+libs/
+*.so
+*.a
+*.o
+*.apk
